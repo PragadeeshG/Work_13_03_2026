@@ -1,0 +1,15 @@
+create table if not exists records_dashboard_metic_versions(
+metricdentifier Integer not null,
+version_code varchar(255) null,
+version_header char null,
+version_config_id Integer null,
+versioning_sys_name varchar(255) null,
+metadata_count varchar(255) null,
+html_output_id Integer null,
+auth_scope Integer null,
+abstraction_content varchar(255) null,
+key_header Integer null,
+footer_available varchar(255) null,
+default_sort varchar(255) null,
+default_search varchar(255) null,
+constraint records_dashboard_metic_versions_pk primary key(metricdentifier));
